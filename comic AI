@@ -91,7 +91,10 @@
       <p>Đây là nội dung chap truyện của bạn. Bạn có thể chèn thêm hình ảnh comic như bên dưới:</p>
 
       <!-- Example (replace with your comic images) -->
-      <img class="comic-img" src="your_comic_image_here.jpg" alt="Comic Page">
+      <img class="comic-img" src="https://images.comicsmaker.ai/page-img-3969ad8e-eb37-4608-b306-50c6c013a5b6-39a0299b-289e-4697-a9d6-2bdbc93e0526-2025-11-09T15:30:58.719825640Z.webp?type=page">
+      <img class="comic-img" src="https://images.comicsmaker.ai/page-img-3969ad8e-eb37-4608-b306-50c6c013a5b6-fa562b0a-a13c-4e35-a7a2-ae0735031ef2-2025-11-09T15:49:53.330806494Z.webp?type=page">
+      <img class="comic-img" src="https://images.comicsmaker.ai/page-img-3969ad8e-eb37-4608-b306-50c6c013a5b6-0e538510-db9d-4c24-8627-55c73fc30482-2025-11-09T16:08:08.890043117Z.webp?type=page">
+
     </div>
   </div>
 
